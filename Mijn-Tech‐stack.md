@@ -5,6 +5,9 @@ Gatsby is een open-source statische sitegenerator gebouwd bovenop Node.js met be
 
 ## User experience:
 
+### Snelheid
+Omdat er geen tijd wordt verspild met wachten op serverreacties, kunnen de laadtijden van pagina's ongelooflijk snel zijn. Dit is handig als gebruiker
+
 ### Prestaties
 Gstsby maakt gebruik van moderne technologieën, zoals CSS-modules en webpack, dit helpt de prestaties te optimaliseren en de bundelgrootte te minimaliseren. 
 
