@@ -17,3 +17,6 @@ Bovendien brengt het Gatsby.js-team regelmatig nieuwe tutorials en handleidingen
 
 ### Veiligheid
 Gatsby is een serverloos systeem, waardoor het aanvalsoppervlak aanzienlijk wordt verkleind. De serverloze architectuur zorgt ervoor dat de webapplicatie wordt ingezet op een cloudinfrastructuur die wordt beheerd door een externe provider. Dit betekent dat de applicatie geen vaste server of besturingssysteem heeft, wat het voor aanvallers moeilijk maakt om kwetsbaarheden of exploits te identificeren.
+
+### Users 
+Een ander voordeel van Gatsby is dat je eenvoudig progressieve webapplicaties (PWA) kunt bouwen. Dit zijn webapplicaties die offline kunnen werken en gebruikers een native app-achtige ervaring kunnen bieden. Dit is een aanzienlijk voordeel, aangezien PWA's steeds populairder worden vanwege hun gebruiksgemak en de mogelijkheid om een ​​naadloze ervaring op meerdere apparaten te bieden.
