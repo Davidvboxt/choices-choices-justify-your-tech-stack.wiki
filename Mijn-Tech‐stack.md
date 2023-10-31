@@ -29,3 +29,6 @@ Bovendien brengt het Gatsby.js-team regelmatig nieuwe tutorials en handleidingen
 ### Plugins
 Een rijk ecosysteem van plug-ins - Gatsby.js-plug-ins zijn handig voor het integreren van services van derden in uw statische site. Met deze plug-ins kan je een heleboel nuttige diensten, zoals bijvoorbeeld Google Analytics en Google Adsense gebruiken.
 
+## Content management experience
+
+Strapi is een open-source headless CMS dat ontwikkelaars de vrijheid geeft om hun favoriete tools en frameworks te kiezen en waarmee redacteuren hun inhoud kunnen beheren en distribueren via het beheerderspaneel van hun applicatie. Gebaseerd op een plug-insysteem, is Strapi een flexibel CMS waarvan het beheerderspaneel en de API uitbreidbaar zijn - en waarvan elk onderdeel kan worden aangepast aan elk gebruiksscenario. Strapi heeft ook een ingebouwd gebruikerssysteem om in detail te beheren waartoe de beheerders en eindgebruikers toegang hebben.
