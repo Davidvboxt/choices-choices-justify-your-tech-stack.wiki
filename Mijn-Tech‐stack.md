@@ -1,4 +1,4 @@
-# Gatsby & Ghost
+# Gatsby & Strapi
 
 ## Gatsby
 Gatsby is een open-source statische sitegenerator gebouwd bovenop Node.js met behulp van React en GraphQL. Het biedt meer dan 2500 plug-ins om statische sites te maken op basis van bronnen als Markdown-documenten, MDX, afbeeldingen en talloze contentmanagementsystemen zoals WordPress, Drupal en meer.
